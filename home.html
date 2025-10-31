@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="home-page">
+    <header class="home-header">
+        <nav class="navbar home-navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <span class="logo-text">E-Library</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="user-section">
+                <button class="btn-disconnect">Deconnexion</button>
+                <div class="user-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>bienvenu</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="home-main">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenue dans la E-Library</h1>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Rechercher votre livre">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="city-skyline"></div>
+        </section>
+
+        <!-- Books Grid Section -->
+        <section class="books-section">
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="Le Retour d'Ulysse">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Le Retour d'Ulysse</h3>
+                        <p class="book-author">Author: Homère</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="Le Portrait de Dorian Gray">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Le Portrait de Dorian Gray</h3>
+                        <p class="book-author">Author: Oscar Wilde</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="Germinal">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Germinal</h3>
+                        <p class="book-author">Author: Émile Zola</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+
+                <!-- Book 4 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="American Psycho">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">American Psycho</h3>
+                        <p class="book-author">Author: Bret Easton Ellis</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+
+                <!-- Book 5 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="Never Let Me Go">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Never Let Me Go</h3>
+                        <p class="book-author">Author: Kazuo Ishiguro</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+
+                <!-- Book 6 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="assets/9782266204965_1_75.jpg" alt="Candide">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Candide</h3>
+                        <p class="book-author">Author: Voltaire</p>
+                    </div>
+                    <div class="book-actions">
+                        <button class="btn btn-borrow">Emprunter</button>
+                        <button class="btn btn-read">Lire</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="home-footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#2d1b4e" fill-opacity="1" d="M0,128L48,138.7C96,149,192,171,288,165.3C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <h2 class="footer-tagline">Read. <span class="highlight">Learn.</span> Grow.</h2>
+            <p class="footer-copyright">© 2025 E-Library | Privacy Policy | Terms of Use</p>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
+

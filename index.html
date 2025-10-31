@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <span class="logo-text">E-Library</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="login-section">
+                <h1 class="login-title">Login</h1>
+                <form class="login-form" id="loginForm">
+                    <div class="input-group">
+                        <i class="fas fa-user icon"></i>
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock icon"></i>
+                        <input type="password" id="password" placeholder="Mot de passe" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Se connecter</button>
+                    <button type="button" class="btn btn-secondary" onclick="window.location.href='register.html'">S'inscrire</button>
+                </form>
+            </div>
+
+            <div class="illustration-section">
+                <div class="bookshelf">
+                    <div class="shelf shelf-1">
+                        <div class="book book-red"></div>
+                        <div class="book book-blue"></div>
+                        <div class="book book-green"></div>
+                        <div class="book book-orange"></div>
+                        <div class="book book-purple"></div>
+                        <div class="book book-teal"></div>
+                        <div class="book book-yellow"></div>
+                        <div class="book book-pink"></div>
+                        <div class="book book-indigo"></div>
+                        <div class="book book-brown"></div>
+                    </div>
+                    
+                    <div class="shelf shelf-2">
+                        <div class="book book-green"></div>
+                        <div class="book book-orange"></div>
+                        <div class="book book-blue"></div>
+                        <div class="book book-red"></div>
+                        <div class="book book-teal"></div>
+                        <div class="book book-purple"></div>
+                        <div class="book book-yellow"></div>
+                        <div class="book book-indigo"></div>
+                        <div class="book book-pink"></div>
+                        <div class="book book-brown"></div>
+                    </div>
+                    
+                    <!-- Bottom shelf -->
+                    <div class="shelf shelf-3">
+                        <div class="book book-purple"></div>
+                        <div class="book book-red"></div>
+                        <div class="book book-teal"></div>
+                        <div class="book book-orange"></div>
+                        <div class="book book-blue"></div>
+                        <div class="book book-pink"></div>
+                        <div class="book book-green"></div>
+                        <div class="book book-brown"></div>
+                        <div class="book book-yellow"></div>
+                        <div class="book book-indigo"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

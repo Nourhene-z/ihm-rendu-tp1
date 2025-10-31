@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library - Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <span class="logo-text">E-Library</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="login-section register-section">
+                <h1 class="login-title">Register</h1>
+                <form class="login-form register-form" id="registerForm">
+                    <div class="input-group">
+                        <input type="text" id="nom" placeholder="Nom" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="password" placeholder="Mot de passe" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="confirmPassword" placeholder="Confirmation mot de passe" required>
+                    </div>
+                    <div class="input-group select-group">
+                        <select id="userType" required>
+                            <option value="" disabled selected>Etudiant / Enseignant</option>
+                            <option value="etudiant">Etudiant</option>
+                            <option value="enseignant">Enseignant</option>
+                        </select>
+                        <i class="fas fa-list-ul select-icon"></i>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="window.location.href='index.html'">Retour au login</button>
+                    <button type="submit" class="btn btn-secondary">Créer un compte</button>
+                </form>
+            </div>
+
+            <div class="illustration-section register-illustration">
+                <div class="bookshelf-register">
+                    <!-- Decorative white circles -->
+                    <div class="circle circle-1"></div>
+                    <div class="circle circle-2"></div>
+                    <div class="circle circle-3"></div>
+                    
+                    <!-- Left bookshelf column -->
+                    <div class="book-column column-1">
+                        <div class="book-horizontal book-pink-light"></div>
+                        <div class="book-horizontal book-teal-light"></div>
+                        <div class="book-horizontal book-red-dark"></div>
+                        <div class="book-horizontal book-yellow-dark"></div>
+                        <div class="book-horizontal book-teal-medium"></div>
+                        <div class="book-horizontal book-pink-medium"></div>
+                    </div>
+
+                    <!-- Middle-left bookshelf column -->
+                    <div class="book-column column-2">
+                        <div class="book-horizontal book-red-medium"></div>
+                        <div class="book-horizontal book-purple-dark"></div>
+                        <div class="book-horizontal book-yellow-light"></div>
+                        <div class="book-horizontal book-teal-dark"></div>
+                        <div class="book-horizontal book-orange-medium"></div>
+                        <div class="book-horizontal book-pink-dark"></div>
+                    </div>
+
+                    <!-- Middle-right bookshelf column (larger gap) -->
+                    <div class="book-column column-3">
+                        <div class="book-horizontal book-purple-medium"></div>
+                        <div class="book-horizontal book-red-light"></div>
+                        <div class="book-horizontal book-teal-light"></div>
+                        <div class="book-horizontal book-yellow-medium"></div>
+                        <div class="book-horizontal book-pink-light"></div>
+                        <div class="book-horizontal book-orange-dark"></div>
+                    </div>
+
+                    <!-- Right bookshelf column -->
+                    <div class="book-column column-4">
+                        <div class="book-horizontal book-red-dark"></div>
+                        <div class="book-horizontal book-yellow-dark"></div>
+                        <div class="book-horizontal book-orange-light"></div>
+                        <div class="book-horizontal book-purple-light"></div>
+                        <div class="book-horizontal book-teal-medium"></div>
+                        <div class="book-horizontal book-pink-medium"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="register.js"></script>
+</body>
+</html>
+
